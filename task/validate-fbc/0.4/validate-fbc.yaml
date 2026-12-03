@@ -596,7 +596,7 @@ spec:
         requests:
           cpu: 100m
           memory: 1Gi
-      image: quay.io/xdaile/opm_bug_copy:operator-foundry-unauth-fix@sha256:4e929f7c783066e3f249f51a5c87ef3c90cfbc6342e8e8b64d625ac92f96e513
+      image: quay.io/xdaile/opm_bug_copy:operator-foundry-unauth-fix@sha256:3a27a936a1c849cf48844bb2e53cd79f511478c2b4f9538be29ebfe7d4efa525
       # Non-root: earlier steps use HOME=/tmp as root and leave root-owned
       # /tmp/.docker. A step-local HOME lets Tekton cred-init copy SA pull
       # secrets into a writable path without runAsUser: 0.
