@@ -26,6 +26,9 @@
   `sha256:7316ab8300befbd6ab2e5d2a1306cd3e685ef66cc94d3120850aebb6ef39ffdc`
   (longest-prefix ImageDigestMirrorSet matching for related-image pulls;
   CLOUDDST-33354).
+- TEMP: pin mediatype step to
+  `quay.io/xdaile/task-validate-fbc:operator-foundry-unauth-fix@sha256:4e929f7c783066e3f249f51a5c87ef3c90cfbc6342e8e8b64d625ac92f96e513`
+  (401 retry + concurrency 6/1; CLOUDDST-33358 repro).
 
 ## 0.3
 
