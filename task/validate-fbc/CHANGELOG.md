@@ -27,7 +27,7 @@
   (longest-prefix ImageDigestMirrorSet matching for related-image pulls;
   CLOUDDST-33354).
 - TEMP: pin mediatype step to
-  `quay.io/xdaile/opm_bug_copy:operator-foundry-unauth-fix@sha256:1950523d99ffc62d37df6553ff3bcae37b4f79af4e06c0d135c4764f3eba8131`
+  `quay.io/xdaile/opm_bug_copy:operator-foundry-unauth-fix@sha256:e96980f1f34113901053a747ada938c8e4fa7558e650e4ae04c6887c010a58d1`
   (401 retry + concurrency 6/1; CLOUDDST-33358 repro).
 
 ## 0.3
