@@ -596,7 +596,7 @@ spec:
         requests:
           cpu: 100m
           memory: 1Gi
-      image: quay.io/xdaile/opm_bug_copy:operator-foundry-unauth-fix@sha256:e96980f1f34113901053a747ada938c8e4fa7558e650e4ae04c6887c010a58d1
+      image: quay.io/xdaile/opm_bug_copy:operator-foundry-unauth-fix@sha256:c53e2079aa0ae33cc44236d62660356507f414b8dafd8adc423d2b98f8f78492
       # Non-root: earlier steps use HOME=/tmp as root and leave root-owned
       # /tmp/.docker. A step-local HOME lets Tekton cred-init copy SA pull
       # secrets into a writable path without runAsUser: 0.
@@ -611,6 +611,9 @@ spec:
           value: /tmp/mediatype-home
         - name: DOCKER_CONFIG
           value: /tmp/mediatype-home/.docker
+        # TEMP exp1: enable auth-key probe (no secrets). Remove after diagnosis.
+        - name: OF_DOCKERCONFIG_PROBE
+          value: "1"
         - name: SOURCE_CODE_DIR
           value: /var/workdir
         - name: IMAGE_MIRROR_SET_PATH
