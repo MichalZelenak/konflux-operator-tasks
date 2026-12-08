@@ -51,3 +51,5 @@ The `task-generator` directory contains a collection of tools used for generatin
 
 The `hack` directory contains the various scripts that are used during the CI runs of the build/test/release workflow for the individual Tekton tasks.
 
+
+<!-- CLOUDDST-33087 KOT fork smoke 20261208T204003Z -->
