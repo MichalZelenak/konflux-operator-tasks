@@ -34,6 +34,7 @@
 ### Fixed
 
 - Select the matching Quay credentials for each remote catalog render with the OCP 4.12 and 4.13 base-image `opm`.
+- Pin `konflux-test` to `quay.io/xdaile/konflux-test:opm-auth-a3c432f@sha256:af83c6576a7b27aa15f1a2a695f04bf497257e03732de250cc603e415d0ca44b`, which carries that credential selection.
 
 ## 0.3
 
